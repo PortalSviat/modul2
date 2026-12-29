@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Встретимся в театре — Театр водяных фигур</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header class="header">
+        <img src="images/wave.svg" alt="">
+        <h1>Встретимся <span>в театре</span></h1>
+        <img src="images/wave.svg" alt="">
+        <p>Афиша, билеты и маленькие радости</p>
+    </header>
+
+    <main class="board">
+        <section class="paper poster">
+            <img class="sheet" src="images/paper1.svg" alt="">
+            <img class="tape" src="images/tape1.svg" alt="">
+            <h2>Магия<br>воды</h2>
+            <img class="big-fish" src="images/fish1.svg" alt="">
+            <img class="wave-left" src="images/wave-left.svg" alt="">
+            <img class="wave-right" src="images/wave-right.svg" alt="">
+            <p>21 декабря · 19:00</p>
+        </section>
+
+        <section class="paper schedule">
+            <img class="sheet" src="images/paper2.svg" alt="">
+            <img class="pin" src="images/pin.png" alt="">
+            <img class="ticket" src="images/ticket.svg" alt="">
+            <h2>Ближайшие<br>спектакли</h2>
+            <ul>
+                <li>21 декабря · 19:00</li>
+                <li>27 декабря · 18:00</li>
+                <li>5 января · 19:00</li>
+            </ul>
+        </section>
+
+        <section class="paper about">
+            <img class="sheet" src="images/paper3.svg" alt="">
+            <img class="tape" src="images/tape3.svg" alt="">
+            <h2>Наш театр</h2>
+            <img class="fish-left" src="images/fish2.svg" alt="">
+            <img class="fish-center" src="images/fish3.svg" alt="">
+            <img class="fish-right" src="images/fish4.svg" alt="">
+            <p>Истории, рассказанные<br>водой</p>
+            <img class="wave" src="images/wave-about.svg" alt="">
+        </section>
+
+        <section class="paper merch">
+            <img class="sheet" src="images/paper4.svg" alt="">
+            <img class="tape" src="images/tape4.svg" alt="">
+            <h2>Частичка<br>театра<br>с собой</h2>
+            <img class="underline" src="images/underline.svg" alt="">
+            <p>Нажми на мерч →</p>
+
+            <!-- Каждый видимый рисунок переключает на следующий предмет. -->
+            <input type="radio" name="merch" id="bag" aria-label="Шоппер" checked>
+            <input type="radio" name="merch" id="shirt" aria-label="Футболка">
+            <input type="radio" name="merch" id="badges" aria-label="Значки">
+
+            <label for="shirt"><img src="images/bag.svg" alt="Шоппер"></label>
+            <label for="badges"><img src="images/shirt.svg" alt="Футболка"></label>
+            <label for="bag"><img src="images/badges.svg" alt="Значки"></label>
+        </section>
+
+        <section class="paper tickets">
+            <img class="sheet" src="images/paper5.svg" alt="">
+            <img class="tape-left" src="images/tape-left.svg" alt="">
+            <img class="tape-right" src="images/tape-right.svg" alt="">
+            <h2>Ваш вечер у воды</h2>
+            <p>Успей взять лучшие места</p>
+            <img class="tear-left" src="images/tear1.svg" alt="">
+            <img class="tear-right" src="images/tear2.svg" alt="">
+            <div class="stubs">
+                <span>Первый<br>ряд</span>
+                <span>Первый<br>ряд</span>
+                <span>Первый<br>ряд</span>
+                <span>Первый<br>ряд</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <img class="fish" src="images/fish5.svg" alt="">
+        <img class="fish" src="images/fish5.svg" alt="">
+        <img class="wave" src="images/wave-footer.svg" alt="">
+        <img class="fish" src="images/fish5.svg" alt="">
+        <img class="fish" src="images/fish6.svg" alt="">
+    </footer>
+</body>
+</html>

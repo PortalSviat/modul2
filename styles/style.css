@@ -1,0 +1,595 @@
+@font-face {
+    font-family: "Marck Script";
+    src: url("../fonts/MarckScript-Regular.ttf") format("truetype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #0c237d;
+    background: #dceffd;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, .tickets p {
+    font-family: "Marck Script", cursive;
+    font-weight: normal;
+    line-height: 1.25;
+}
+
+img {
+    display: block;
+}
+
+/* Шапка */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: min(2.2vw, 42px) 2.6% 0;
+    text-align: center;
+}
+
+.header img {
+    width: 10.65%;
+}
+
+h1 {
+    font-size: min(6.48vw, 124px);
+}
+
+.header p {
+    width: 100%;
+    margin-top: -1.25%;
+    padding-bottom: 0.25%;
+    font-size: min(1.85vw, 36px);
+}
+
+/* Доска объявлений */
+.board {
+    display: grid;
+    grid-template-columns: 541fr 504fr 564fr;
+    grid-template-areas:
+        "poster schedule merch"
+        "poster about    tickets";
+    column-gap: 1.5%;
+    align-items: start;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 2% min(2.08vw, 40px);
+    overflow: clip visible;
+}
+
+.paper {
+    position: relative;
+    isolation: isolate;
+    text-align: center;
+    transform-origin: 50% 2%;
+    transition: transform 0.45s ease;
+}
+
+@media (hover: hover) {
+    .paper:hover {
+        transform: rotate(1.5deg);
+    }
+
+    .schedule:hover, .about:hover {
+        transform: rotate(-1.5deg);
+    }
+
+    .merch label:hover img {
+        transform: scale(1.03);
+    }
+}
+
+@media (hover: none) {
+    .paper:active {
+        transform: rotate(1.5deg);
+    }
+}
+
+.paper img {
+    position: absolute;
+    pointer-events: none;
+}
+
+.sheet {
+    z-index: -1;
+}
+
+/* Афиша */
+.poster {
+    grid-area: poster;
+    aspect-ratio: 541 / 735;
+    font-size: min(5.79vw, 111px);
+    transform-origin: 44% 0;
+}
+
+.poster .sheet {
+    width: 103.5%;
+    left: -1.66%;
+    top: -0.54%;
+}
+
+.poster .tape {
+    width: 19%;
+    top: -10%;
+    left: 34.2%;
+}
+
+.poster h2 {
+    margin-top: 6%;
+    margin-right: 1.5%;
+    font-size: 1em;
+    transform: rotate(-0.9deg);
+}
+
+.big-fish {
+    width: 70.7%;
+    top: 41.8%;
+    left: 14.6%;
+}
+
+.wave-left, .wave-right {
+    width: 32.3%;
+}
+
+.wave-left {
+    left: 11%;
+    top: 63.6%;
+}
+
+.wave-right {
+    left: 53.3%;
+    top: 66.4%;
+}
+
+.poster p {
+    margin-top: 54.5%;
+    margin-left: 1.4%;
+    font-size: 0.34em;
+    transform: rotate(-0.9deg);
+}
+
+/* Расписание */
+.schedule {
+    grid-area: schedule;
+    aspect-ratio: 504 / 353;
+    margin-top: 18%;
+    right: 1.2%;
+    text-align: left;
+    font-size: min(3.53vw, 68px);
+    transform-origin: 51% 0;
+}
+
+.schedule .sheet {
+    width: 103.57%;
+    left: -1.79%;
+    top: -1.13%;
+}
+
+.pin {
+    width: 27.8%;
+    top: -24.4%;
+    left: 39.7%;
+}
+
+.ticket {
+    width: 22.8%;
+    top: 14.4%;
+    left: 73.3%;
+}
+
+.schedule h2 {
+    margin: 4.5% 0 0 5.5%;
+    font-size: 1em;
+    transform: rotate(0.6deg);
+    transform-origin: left;
+}
+
+.schedule ul {
+    list-style: none;
+    margin: 1.75% 8% 0;
+    font-size: 0.475em;
+    line-height: 1.16;
+}
+
+.schedule li {
+    padding-left: 0.8%;
+    transform: rotate(0.6deg);
+    transform-origin: left;
+}
+
+.schedule li + li {
+    background: url("../images/line.svg") center top / 100% auto no-repeat;
+    padding-top: 2.5%;
+    margin-top: 1.6%;
+}
+
+/* Наш театр */
+.about {
+    grid-area: about;
+    aspect-ratio: 504 / 351;
+    margin-top: 10.1%;
+    font-size: min(4.51vw, 87px);
+}
+
+.about .sheet {
+    width: 103.77%;
+    top: -3.49%;
+    left: -1.79%;
+}
+
+.about .tape {
+    width: 16.8%;
+    top: -2.35%;
+    left: 44.6%;
+}
+
+.about h2 {
+    margin-top: 5.6%;
+    font-size: 1em;
+    transform: rotate(0.7deg);
+}
+
+.about p {
+    font-size: 0.385em;
+    margin-top: 8.7%;
+    transform: rotate(0.7deg);
+}
+
+.fish-left {
+    width: 23.8%;
+    left: 6%;
+    top: 55%;
+}
+
+.fish-center {
+    width: 22.4%;
+    left: 38.9%;
+    top: 29.9%;
+}
+
+.fish-right {
+    width: 23.4%;
+    left: 69.6%;
+    top: 54.1%;
+}
+
+.about .wave {
+    width: 34.7%;
+    left: 32.7%;
+    top: 86%;
+}
+
+/* Мерч */
+.merch {
+    grid-area: merch;
+    aspect-ratio: 564 / 399;
+    margin-top: 1.24%;
+    text-align: left;
+    font-size: min(3.59vw, 69px);
+    transform-origin: 49% 1%;
+}
+
+.merch .sheet {
+    width: 103.2%;
+    top: -4.58%;
+    left: -1.6%;
+}
+
+.merch .tape {
+    width: 15.1%;
+    top: -3.6%;
+    left: 42.3%;
+}
+
+.merch h2 {
+    margin: 6.8% 0 0 5.7%;
+    font-size: 1em;
+    line-height: 0.775;
+    transform: rotate(-1.8deg);
+    transform-origin: left;
+}
+
+.underline {
+    width: 31.9%;
+    top: 45.4%;
+    left: 4.7%;
+}
+
+.merch p {
+    width: 42%;
+    margin: 18.6% 0 0 7.4%;
+    padding-bottom: 1.8%;
+    white-space: nowrap;
+    font-size: 0.45em;
+    background: url("../images/line-merch.svg") center bottom / 100% auto no-repeat;
+    transform: rotate(-1.8deg);
+}
+
+.merch input {
+    position: absolute;
+    opacity: 0;
+    right: 25%;
+    top: 45%;
+}
+
+.merch label {
+    display: none;
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+}
+
+#bag:checked ~ label[for="shirt"],
+#shirt:checked ~ label[for="badges"],
+#badges:checked ~ label[for="bag"] {
+    display: block;
+}
+
+.merch label img {
+    width: 39%;
+    height: 65%;
+    object-fit: contain;
+    left: 52.3%;
+    top: 14.3%;
+    transition: transform 0.25s;
+}
+
+.merch label:active img {
+    transform: scale(0.96);
+}
+
+.merch input:focus-visible ~ label img {
+    outline: 2px solid #2852d7;
+}
+
+/* Отрывные билеты */
+.tickets {
+    grid-area: tickets;
+    width: 86.5%;
+    aspect-ratio: 488 / 360;
+    margin: 6.1% auto 0;
+    font-size: min(3.53vw, 68px);
+}
+
+.tickets .sheet {
+    width: 121.6%;
+    left: -11.47%;
+    top: -12.36%;
+}
+
+.tape-left {
+    width: 15.6%;
+    top: -9.3%;
+    left: -9.6%;
+}
+
+.tape-right {
+    width: 14.7%;
+    top: -11.25%;
+    right: -8.2%;
+}
+
+.tickets h2 {
+    margin-top: 8%;
+    font-size: 1em;
+    transform: rotate(-0.5deg);
+}
+
+.tickets p {
+    font-size: 0.59em;
+    margin-top: 1.2%;
+    transform: rotate(-0.5deg);
+}
+
+.tear-left, .tear-right {
+    top: 65%;
+    width: 17.45%;
+    left: 18.45%;
+}
+
+.tear-right {
+    top: 64.6%;
+    left: 80.4%;
+    width: 31.4%;
+}
+
+.stubs {
+    display: flex;
+    position: absolute;
+    top: 67.5%;
+    width: 100%;
+    height: 28%;
+    align-items: center;
+    font-size: 0.394em;
+}
+
+.stubs span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    width: 14.8%;
+    height: 100%;
+}
+
+.stubs span:first-child {
+    width: 18%;
+    margin-right: 17.4%;
+}
+
+/* Рыбки вдоль волн */
+.footer {
+    display: flex;
+    margin-top: auto;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5.2%;
+    height: min(4.17vw, 80px);
+    background: white url("../images/line-footer.svg") center top / 97.2% auto no-repeat;
+    overflow: hidden;
+}
+
+.footer .wave {
+    width: 11.3%;
+    margin: 0 auto;
+}
+
+.fish {
+    width: 6.46%;
+    animation: swim 6s ease-in-out infinite alternate;
+}
+
+.fish + .fish {
+    margin-left: 2.6%;
+}
+
+.fish:nth-child(4), .fish:nth-child(5) {
+    animation-delay: -3s;
+}
+
+@keyframes swim {
+    from { transform: translate(35%, 8%); }
+    to { transform: translate(-55%, -5%); }
+}
+
+/* Планшеты */
+@media (max-width: 1100px) {
+    .header {
+        padding: 4% 3% 0;
+    }
+
+    .header p {
+        margin-top: 0;
+        font-size: 2.6vw;
+    }
+
+    .board {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "poster schedule"
+            "poster about"
+            "merch  tickets";
+        column-gap: 4%;
+        padding: 10% 4% 6%;
+    }
+
+    .poster { font-size: 8.15vw; }
+
+    .schedule {
+        margin-top: 0;
+        right: 0;
+        font-size: 5.34vw;
+    }
+
+    .about {
+        margin-top: 8%;
+        font-size: 6.83vw;
+    }
+
+    .merch {
+        margin-top: 15%;
+        font-size: 4.86vw;
+    }
+
+    .tickets {
+        margin-top: 19%;
+        font-size: 4.77vw;
+    }
+
+    .footer { height: 7vw; }
+    .fish { width: 10%; }
+    .footer .wave { width: 16%; }
+}
+
+/* Телефоны */
+@media (max-width: 700px) {
+    .header {
+        justify-content: center;
+        padding: 4.77% 0 0;
+    }
+
+    h1 {
+        font-size: 12.5vw;
+        line-height: 1;
+    }
+
+    h1 span {
+        display: block;
+    }
+
+    .header img {
+        width: 15%;
+        margin: 12.5% -3.6% 0;
+    }
+
+    .header p {
+        margin-top: 3.64%;
+        font-size: 4.32vw;
+        line-height: 1.37;
+    }
+
+    .board {
+        grid-template-columns: 1fr;
+        grid-template-areas: "poster" "schedule" "about" "merch" "tickets";
+        justify-items: center;
+        padding: 14.5% 6.36% 11.1%;
+    }
+
+    .poster {
+        width: 97.4%;
+        font-size: 15.7vw;
+    }
+
+    .schedule {
+        width: 99.2%;
+        margin-top: 24.2%;
+        font-size: 10.48vw;
+    }
+
+    .about {
+        width: 98.75%;
+        margin-top: 12.25%;
+        font-size: 13.33vw;
+    }
+
+    .merch {
+        width: 100%;
+        margin-top: 10.7%;
+        font-size: 9.62vw;
+    }
+
+    .tickets {
+        width: 94.3%;
+        margin-top: 15.9%;
+        font-size: 10.3vw;
+    }
+
+    .footer {
+        height: 14.55vw;
+        padding: 0 4%;
+    }
+
+    .fish { width: 15.8%; }
+    .fish + .fish { margin-left: 2.2%; }
+    .footer .wave { width: 20.7%; }
+
+    @keyframes swim {
+        from { transform: translate(18%, 8%); }
+        to { transform: translate(-18%, -5%); }
+    }
+}

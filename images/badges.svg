@@ -1,0 +1,60 @@
+<svg width="172" height="158" viewBox="0 0 172 158" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#151;&#208;&#189;&#208;&#176;&#209;&#135;&#208;&#186;&#208;&#184;">
+<g id="Ellipse 38" filter="url(#filter0_d_437_7236)">
+<circle cx="34.4468" cy="33.896" r="33.6205" fill="white" stroke-width="0.551155" stroke="black"/>
+</g>
+<g id="Ellipse 39" filter="url(#filter1_d_437_7236)">
+<circle cx="50.4312" cy="117.672" r="33.6205" fill="white" stroke-width="0.551155" stroke="black"/>
+</g>
+<g id="Ellipse 40" filter="url(#filter2_d_437_7236)">
+<circle cx="127.592" cy="74.1304" r="39.6832" fill="white" stroke-width="0.551155" stroke="black"/>
+</g>
+<g id="06-merch-fish-211">
+<path id="06-merch-shape-212" d="M25.2896 38.4451C29.6378 28.2077 46.8038 22.6356 53.5123 25.2847C51.2294 32.1264 35.9269 41.6947 25.2896 38.4451Z" fill="#294CDB"/>
+<path id="06-merch-shape-213" d="M25.29 38.4453C14.5531 34.33 13.5106 40.8974 16.5323 40.8567C20.1784 40.5248 23.3586 39.1939 25.29 38.4453Z" fill="#294CDB"/>
+<path id="06-merch-shape-214" d="M25.2862 38.4453C21.5371 49.3155 15.8361 45.8926 17.8096 43.604C20.4075 41.0243 23.4712 39.4436 25.2862 38.4453Z" fill="#294CDB"/>
+</g>
+<g id="06-merch-fish-211_2">
+<path id="06-merch-shape-212_2" d="M41.274 122.221C45.6222 111.983 62.7882 106.411 69.4966 109.06C67.2138 115.902 51.9112 125.47 41.274 122.221Z" fill="#294CDB"/>
+<path id="06-merch-shape-213_2" d="M41.2744 122.22C30.5375 118.105 29.495 124.673 32.5167 124.632C36.1628 124.3 39.343 122.969 41.2744 122.22Z" fill="#294CDB"/>
+<path id="06-merch-shape-214_2" d="M41.2705 122.22C37.5215 133.091 31.8205 129.668 33.794 127.379C36.3919 124.8 39.4556 123.219 41.2705 122.22Z" fill="#294CDB"/>
+</g>
+<g id="06-merch-fish-211_3">
+<path id="06-merch-shape-212_3" d="M116.796 79.4925C121.922 67.424 142.158 60.8553 150.067 63.9781C147.376 72.0436 129.336 83.3232 116.796 79.4925Z" fill="#294CDB"/>
+<path id="06-merch-shape-213_3" d="M116.796 79.4926C104.138 74.6413 102.91 82.3834 106.472 82.3354C110.77 81.9441 114.519 80.3751 116.796 79.4926Z" fill="#294CDB"/>
+<path id="06-merch-shape-214_3" d="M116.794 79.4927C112.375 92.3071 105.654 88.272 107.981 85.5741C111.043 82.533 114.655 80.6696 116.794 79.4927Z" fill="#294CDB"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_437_7236" x="-0.00037384" y="0" width="72.2022" height="73.8548" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1.65347" dy="3.85809"/>
+<feGaussianBlur stdDeviation="1.10231"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_437_7236"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_437_7236" result="shape"/>
+</filter>
+<filter id="filter1_d_437_7236" x="15.984" y="83.7756" width="72.2022" height="73.8548" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1.65347" dy="3.85809"/>
+<feGaussianBlur stdDeviation="1.10231"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_437_7236"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_437_7236" result="shape"/>
+</filter>
+<filter id="filter2_d_437_7236" x="87.0817" y="34.1716" width="84.3272" height="85.9802" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1.65347" dy="3.85809"/>
+<feGaussianBlur stdDeviation="1.10231"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_437_7236"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_437_7236" result="shape"/>
+</filter>
+</defs>
+</svg>
